@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* * {
+  font-family: sans-serif;
+  background: black;
+  color: white;
+} */
+
+h1 {
+  font-size: 50px;
+  font-weight: 700;
+  text-decoration: underline;
+  color: #053345;
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+@media only screen and (max-width:700px) {
+  h1 {
+    font-size: 30px;
+  }
+}
